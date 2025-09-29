@@ -1,0 +1,13 @@
+.box {
+  width: 428px;
+  height: 1578px;
+}
+
+.box .MAIN-BACKGROUND {
+  position: fixed;
+  top: -1505px;
+  left: -3921px;
+  width: 428px;
+  height: 1578px;
+  background-color: #f4f8fe;
+}
